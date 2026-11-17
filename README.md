@@ -22,8 +22,8 @@ not force a monitor refresh or change DPI awareness.
 Version 2.0.0 accepts HWNDs only, replacing AHK title/text searches, last-found
 window behavior and symbolic flag strings. Original lookup ordering is retained.
 
-Requires external **MonitorExGetUtils 2.x, minimum 2.0.0**, checked by the sibling
-`library-build` targets. See [build and smoke-test instructions](tests/README.md).
+Requires external **MonitorExGetUtils 2.x, minimum 2.0.0**, checked by the
+bundled version target. See [build and smoke-test instructions](tests/README.md).
 
 Source: `main-ahkv1.1/winGetWhichMonitor.ahk` version 1.0.1.
 Author: SevenKeyboard Ltd. (2026). License: MIT License.

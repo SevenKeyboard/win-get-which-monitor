@@ -14,10 +14,12 @@ uses `-r win-x64` or `-r win-x86` with `-p:PublishAot=true`.
 
 The source project references the sibling
 `monitor-ex-get-utils/main-cs/src/SevenKeyboard.MonitorExGetUtils/SevenKeyboard.MonitorExGetUtils.csproj`.
-The imported `library-build/main-cs/CheckLibraryVersions.targets` requires the
-same major version and at least **2.0.0**. Dependencies remain external.
-Override `MonitorExGetUtilsProjectPath` and `LibraryBuildTargetsPath` as MSBuild
-properties for a different checkout layout.
+The bundled `build/CheckLibraryVersions.targets` checks for MonitorExGetUtils
+**2.x, at least 2.0.0**. That project also needs the sibling
+`display-monitor-info-manager/main-cs` checkout (2.x, at least 2.0.0). Keep all
+checkouts under a common parent in `<repo>/main-cs`. Override
+`MonitorExGetUtilsProjectPath` and, if needed,
+`DisplayMonitorInfoManagerProjectPath` for a different layout.
 
 Tests cover first-match indexing, full-width handles, missing/invalid handles,
 default and raw flags, and native results for one hidden, inactive test-owned
